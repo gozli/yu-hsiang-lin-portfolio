@@ -75,6 +75,7 @@ export const EXPERIENCES = [
     highlights: [
       "Led a 4-person platform team across 4 concurrent projects, achieving 100% on-time delivery of all software milestones with zero critical quality escapes.",
       "Implemented Google Widevine DRM manufacturing test solutions for automotive IVI/RSE, supporting 5+ major OEMs with annual production exceeding 300,000 units.",
+      "Developed Apple FairPlay DRM functionality on the Qualcomm QAM8255 platform.",
       "Managed BSP / Linux kernel driver development for Qualcomm and Telechips platforms.",
       "Established secure factory key delivery process, achieving 0% unauthorized access incidents.",
     ],
